@@ -1,0 +1,16 @@
+# Please refer https://aka.ms/HTTPSinContainer on how to setup an https developer certificate for your ASP.NET Core service.
+
+services:
+  hrapi:
+    image: hrapi
+    build:
+      context: .
+      dockerfile: hr-api/Dockerfile
+      args:
+        - configuration=Debug
+    ports:
+      - 5267:5267
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    volumes:
+      - ~/.vsdbg:/remote_debugger:rw
