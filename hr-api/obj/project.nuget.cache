@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "UGfblLNdtsg=",
+  "dgSpecHash": "GilqSj69Coc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\yamba\\OneDrive\\Desktop\\Учеба\\Практика 21 школа\\hr-api\\hr-api.csproj",
+  "projectFilePath": "C:\\Users\\yamba\\OneDrive\\Desktop\\HH-AI\\hr-api\\hr-api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\yamba\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\yamba\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\7.0.0\\microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",
