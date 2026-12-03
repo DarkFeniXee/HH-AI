@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 340px; font-family: system-ui, sans-serif; padding: 12px; margin: 0; color: #1f2937; }
+    h3 { margin: 0 0 10px; font-size: 16px; }
+    label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; color: #4b5563; }
+    select, button { width: 100%; padding: 8px; border-radius: 6px; border: 1px solid #d1d5db; margin-bottom: 10px; font-size: 13px; box-sizing: border-box; }
+    button { background: #2563eb; color: white; border: none; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    .btn-green { background: #16a34a; }
+    .btn-green:hover { background: #15803d; }
+    .btn-red { background: #dc2626; }
+    .btn-red:hover { background: #b91c1c; }
+    .card { background: #f3f4f6; padding: 10px; border-radius: 6px; font-size: 12px; margin-top: 8px; white-space: pre-wrap; }
+    .score { font-size: 18px; font-weight: 700; color: #2563eb; margin-bottom: 6px; }
+    .row { display: flex; gap: 6px; }
+  </style>
+</head>
+<body>
+  <h3>HR AI — Помощник рекрутера</h3>
+
+  <label>Активная вакансия:</label>
+  <select id="vacancySelect">
+    <option value="">Загрузка вакансий...</option>
+  </select>
+
+  <button id="importVacancyBtn">Сохранить страницу как вакансию</button>
+  <button id="evaluateResumeBtn" class="btn-green">Оценить резюме со страницы</button>
+
+  <div id="resultBox" style="display:none;" class="card">
+    <div class="score" id="scoreText"></div>
+    <div id="summaryText"></div>
+    <div class="row" style="margin-top: 10px;">
+      <button id="inviteBtn" class="btn-green">Пригласить</button>
+      <button id="rejectBtn" class="btn-red">Отказать</button>
+    </div>
+  </div>
+
+  <div id="statusMsg" style="font-size: 12px; color: #4b5563; margin-top: 6px;"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

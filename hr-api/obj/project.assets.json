@@ -3072,11 +3072,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\yamba\\OneDrive\\Desktop\\Учеба\\Практика 21 школа\\hr-api\\hr-api.csproj",
+      "projectUniqueName": "C:\\Users\\yamba\\OneDrive\\Desktop\\HH-AI\\hr-api\\hr-api.csproj",
       "projectName": "hr-api",
-      "projectPath": "C:\\Users\\yamba\\OneDrive\\Desktop\\Учеба\\Практика 21 школа\\hr-api\\hr-api.csproj",
+      "projectPath": "C:\\Users\\yamba\\OneDrive\\Desktop\\HH-AI\\hr-api\\hr-api.csproj",
       "packagesPath": "C:\\Users\\yamba\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\yamba\\OneDrive\\Desktop\\Учеба\\Практика 21 школа\\hr-api\\obj\\",
+      "outputPath": "C:\\Users\\yamba\\OneDrive\\Desktop\\HH-AI\\hr-api\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
